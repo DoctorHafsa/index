@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hafsa Store | Premium Collection</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins', sans-serif;
+    background:#f8f5f2;
+    color:#333;
+}
+
+/* HEADER */
+header{
+    background:#111;
+    padding:20px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-family:'Playfair Display', serif;
+    font-size:28px;
+    color:#d4af37;
+    letter-spacing:2px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:25px;
+    font-size:15px;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#d4af37;
+}
+
+/* HERO */
+.hero{
+    height:70vh;
+    background:linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)),
+    url("https://images.unsplash.com/photo-1490481651871-ab68de25d43d") center/cover;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+}
+
+.hero h1{
+    font-family:'Playfair Display', serif;
+    font-size:50px;
+    margin-bottom:15px;
+}
+
+.hero p{
+    font-size:18px;
+    letter-spacing:1px;
+}
+
+/* PRODUCTS */
+.products{
+    padding:80px 8%;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:35px;
+}
+
+.card{
+    background:white;
+    border-radius:12px;
+    overflow:hidden;
+    box-shadow:0 10px 30px rgba(0,0,0,0.1);
+    transition:0.4s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card img{
+    width:100%;
+    height:350px;
+    object-fit:cover;
+}
+
+.card-content{
+    padding:20px;
+    text-align:center;
+}
+
+.card h3{
+    font-family:'Playfair Display', serif;
+    margin-bottom:10px;
+}
+
+.price{
+    color:#d4af37;
+    font-weight:600;
+    margin-bottom:15px;
+}
+
+button{
+    padding:10px 25px;
+    border:none;
+    background:#111;
+    color:white;
+    border-radius:30px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#d4af37;
+    color:black;
+}
+
+/* FOOTER */
+footer{
+    background:#111;
+    color:white;
+    text-align:center;
+    padding:25px;
+    margin-top:50px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">HAFSA STORE</div>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Collection</a>
+        <a href="#">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <div>
+        <h1>Luxury Women Collection</h1>
+        <p>Elegant • Timeless • Premium Quality</p>
+    </div>
+</section>
+
+<section class="products">
+
+<!-- Premium Products -->
+
+<div class="card">
+<img src="https://source.unsplash.com/600x800/?women,luxury,dress,1">
+<div class="card-content">
+<h3>Royal Evening Dress</h3>
+<div class="price">Rs. 8,500</div>
+<button>Shop Now</button>
+</div>
+</div>
+
+<div class="card">
+<img src="https://source.unsplash.com/600x800/?women,elegant,fashion,2">
+<div class="card-content">
+<h3>Signature Couture</h3>
+<div class="price">Rs. 9,200</div>
+<button>Shop Now</button>
+</div>
+</div>
+
+<div class="card">
+<img src="https://source.unsplash.com/600x800/?women,premium,clothing,3">
+<div class="card-content">
+<h3>Luxury Silk Outfit</h3>
+<div class="price">Rs. 7,800</div>
+<button>Shop Now</button>
+</div>
+</div>
+
+<div class="card">
+<img src="https://source.unsplash.com/600x800/?women,highfashion,4">
+<div class="card-content">
+<h3>Designer Collection</h3>
+<div class="price">Rs. 10,500</div>
+<button>Shop Now</button>
+</div>
+</div>
+
+<div class="card">
+<img src="https://source.unsplash.com/600x800/?women,abaya,luxury,5">
+<div class="card-content">
+<h3>Premium Abaya</h3>
+<div class="price">Rs. 6,900</div>
+<button>Shop Now</button>
+</div>
+</div>
+<div class="card">
+<img src="https://source.unsplash.com/600x800/?women,abaya,luxury,5">
+<div class="card-content">
+<h3>Premium Abaya</h3>
+<div class="price">Rs. 6,900</div>
+<button>Shop Now</button>
+</div>
+</div>
+<div class="card">
+<img src="https://source.unsplash.com/600x800/?women,abaya,luxury,5">
+<div class="card-content">
+<h3>Premium Abaya</h3>
+<div class="price">Rs. 6,900</div>
+<button>Shop Now</button>
+</div>
+</div>
+<div class="card">
+<img src="https://source.unsplash.com/600x800/?women,abaya,luxury,5">
+<div class="card-content">
+<h3>Premium Abaya</h3>
+<div class="price">Rs. 6,900</div>
+<button>Shop Now</button>
+</div>
+</div>
+<div class="card">
+<img src="https://source.unsplash.com/600x800/?women,abaya,luxury,5">
+<div class="card-content">
+<h3>Premium Abaya</h3>
+<div class="price">Rs. 6,900</div>
+<button>Shop Now</button>
+</div>
+</div>
+<div class="card">
+<img src="https://source.unsplash.com/600x800/?women,abaya,luxury,5">
+<div class="card-content">
+<h3>Premium Abaya</h3>
+<div class="price">Rs. 6,900</div>
+<button>Shop Now</button>
+</div>
+</div>
+<div class="card">
+<img src="https://source.unsplash.com/600x800/?women,abaya,luxury,5">
+<div class="card-content">
+<h3>Premium Abaya</h3>
+<div class="price">Rs. 6,900</div>
+<button>Shop Now</button>
+</div>
+</div>
+<div class="card">
+<img src="https://source.unsplash.com/600x800/?women,abaya,luxury,5">
+<div class="card-content">
+<h3>Premium Abaya</h3>
+<div class="price">Rs. 6,900</div>
+<button>Shop Now</button>
+</div>
+</div>
+<div class="card">
+<img src="https://source.unsplash.com/600x800/?women,abaya,luxury,5">
+<div class="card-content">
+<h3>Premium Abaya</h3>
+<div class="price">Rs. 6,900</div>
+<button>Shop Now</button>
+</div>
+</div>
+<div class="card">
+<img src="https://source.unsplash.com/600x800/?women,abaya,luxury,5">
+<div class="card-content">
+<h3>Premium Abaya</h3>
+<div class="price">Rs. 6,900</div>
+<button>Shop Now</button>
+</div>
+</div>
+<div class="card">
+<img src="https://source.unsplash.com/600x800/?women,abaya,luxury,5">
+<div class="card-content">
+<h3>Premium Abaya</h3>
+<div class="price">Rs. 6,900</div>
+<button>Shop Now</button>
+</div>
+</div>
+<div class="card">
+<img src="https://source.unsplash.com/600x800/?women,abaya,luxury,5">
+<div class="card-content">
+<h3>Premium Abaya</h3>
+<div class="price">Rs. 6,900</div>
+<button>Shop Now</button>
+</div>
+</div>
+<div class="card">
+<img src="https://source.unsplash.com/600x800/?women,abaya,luxury,5">
+<div class="card-content">
+<h3>Premium Abaya</h3>
+<div class="price">Rs. 6,900</div>
+<button>Shop Now</button>
+</div>
+</div>
+<div class="card">
+<img src="https://source.unsplash.com/600x800/?women,abaya,luxury,5">
+<div class="card-content">
+<h3>Premium Abaya</h3>
+<div class="price">Rs. 6,900</div>
+<button>Shop Now</button>
+</div>
+</div>
+<div class="card">
+<img src="https://source.unsplash.com/600x800/?women,abaya,luxury,5">
+<div class="card-content">
+<h3>Premium Abaya</h3>
+<div class="price">Rs. 6,900</div>
+<button>Shop Now</button>
+</div>
+</div>
+<div class="card">
+<img src="https://source.unsplash.com/600x800/?women,abaya,luxury,5">
+<div class="card-content">
+<h3>Premium Abaya</h3>
+<div class="price">Rs. 6,900</div>
+<button>Shop Now</button>
+</div>
+</div>
+<div class="card">
+<img src="https://source.unsplash.com/600x800/?women,abaya,luxury,5">
+<div class="card-content">
+<h3>Premium Abaya</h3>
+<div class="price">Rs. 6,900</div>
+<button>Shop Now</button>
+</div>
+</div>
+<div class="card">
+<img src="https://source.unsplash.com/600x800/?women,abaya,luxury,5">
+<div class="card-content">
+<h3>Premium Abaya</h3>
+<div class="price">Rs. 6,900</div>
+<button>Shop Now</button>
+</div>
+</div>
+<div class="card">
+<img src="https://source.unsplash.com/600x800/?women,abaya,luxury,5">
+<div class="card-content">
+<h3>Premium Abaya</h3>
+<div class="price">Rs. 6,900</div>
+<button>Shop Now</button>
+</div>
+</div>
+<div class="card">
+<img src="https://source.unsplash.com/600x800/?women,abaya,luxury,5">
+<div class="card-content">
+<h3>Premium Abaya</h3>
+<div class="price">Rs. 6,900</div>
+<button>Shop Now</button>
+</div>
+</div>
+<div class="card">
+<img src="https://source.unsplash.com/600x800/?women,abaya,luxury,5">
+<div class="card-content">
+<h3>Premium Abaya</h3>
+<div class="price">Rs. 6,900</div>
+<button>Shop Now</button>
+</div>
+</div>
+<div class="card">
+<img src="https://source.unsplash.com/600x800/?women,winter,fashion,6">
+<div class="card-content">
+<h3>Winter Royal Coat</h3>
+<div class="price">Rs. 11,000</div>
+<button>Shop Now</button>
+</div>
+</div>
+
+</section>
+
+<footer>
+© 2026 Hafsa Store | Premium Fashion Brand
+</footer>
+
+</body>
+</html>
